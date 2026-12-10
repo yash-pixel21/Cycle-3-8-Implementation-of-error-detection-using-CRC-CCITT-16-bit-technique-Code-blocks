@@ -1,7 +1,8 @@
 # 8 Implementation of error detection using CRC CCITT [16 bit] technique
 
 # CRC-16 Bit Error Detection 
-
+# Yashwanth S
+# 212223060310
 ## 🧠 AIM
 To write a program for error detection using the Cyclic Redundancy Check (CRC-16 bit) technique.
 
@@ -75,12 +76,11 @@ void main() {
 
 
 }
-
+```
 ## 💻 OUTPUT
 
-<img width="724" height="331" alt="image" src="https://github.com/user-attachments/assets/1f5d9e2b-ad28-4b27-8d96-a50fc26f9752" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/89ba12aa-7cd9-4567-8e50-6c66b8e47deb" />
 
-
-
-
+# Result:
+Thus the error detection using CRC-CCITT[16 bit] technique is implemented and the output is obtained and verified successfully.
 
